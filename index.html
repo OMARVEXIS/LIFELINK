@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LifeLink matches urgent blood requests with nearby, available donors.">
+  <title>LifeLink - Urgent Blood Donor Matching</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div id="app"></div>
+  <div id="toast-root" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <noscript>LifeLink needs JavaScript to run.</noscript>
+
+  <!-- Data Tier -->
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <!-- Logic Tier -->
+  <script src="js/models.js"></script>
+  <script src="js/matching.js"></script>
+  <script src="js/notification.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/requests.js"></script>
+  <script src="js/responses.js"></script>
+  <script src="js/donor.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/seed.js"></script>
+  <!-- Presentation Tier -->
+  <script src="js/ui.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/extras.js"></script>
+  <script src="js/views-public.js"></script>
+  <script src="js/views-requester.js"></script>
+  <script src="js/views-donor.js"></script>
+  <script src="js/views-admin.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
